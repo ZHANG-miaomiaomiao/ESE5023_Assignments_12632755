@@ -50,3 +50,6 @@ HW2 from Lijh（100/100）
 
 你的作业AI痕迹比较明显，且未在pdf文档内说明，我们不希望你过度依赖AI工具完成作业，请自己独立思考
 
+Comemnts on HW4 Liyl(31/30)
+
+Good job！You have solved all problems and .pdf file are wroten clearly! (+1p)
